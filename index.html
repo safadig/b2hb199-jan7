@@ -1,0 +1,1222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Viessmann B2HB 199 Service Brief (Jan 7)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --surface-subtle: #eef1f5;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --muted: #525d6d;
+      --line: #d8dfe7;
+      --line-strong: #bac4d0;
+      --accent: #c8281e;
+      --accent-soft: #fdf2f1;
+      --accent-border: #efc4c0;
+      --ok: #166534;
+      --ok-soft: #eef7f1;
+
+      --text-heading: 1.25rem;
+      --text-body: 0.96875rem;
+      --text-sm: 0.84375rem;
+
+      --radius: 8px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: var(--text-body);
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--bg);
+      font-variant-numeric: tabular-nums;
+      overflow-x: clip;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Sticky single-line jump header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .topbar-inner {
+      max-width: 880px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      min-height: 50px;
+    }
+
+    .brand {
+      flex: 0 0 auto;
+      font-size: 0.96875rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      white-space: nowrap;
+      text-decoration: none;
+    }
+
+    .brand-extra {
+      display: none;
+    }
+
+    .nav-links {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 10px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding: 6px 0;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-links a {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      white-space: nowrap;
+      padding: 4px 2px;
+      border-bottom: 2px solid transparent;
+      transition: color 160ms var(--ease), border-color 160ms var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+
+    /* Main sheet container */
+    .page {
+      max-width: 880px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 16px 12px 52px;
+    }
+
+    .sheet {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      min-width: 0;
+    }
+
+    .section {
+      padding: 20px 16px;
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 64px;
+      min-width: 0;
+    }
+
+    .section:first-child {
+      border-top: none;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.55rem, 4.8vw, 2.1rem);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: var(--text-heading);
+      line-height: 1.25;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: var(--text-body);
+      line-height: 1.35;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      max-width: 65ch;
+      color: var(--ink-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .meta-line {
+      font-size: var(--text-sm);
+      color: var(--muted);
+      margin: 0 0 16px;
+    }
+
+    /* Fault callout band */
+    .fault-note {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 16px 0 20px;
+    }
+
+    .fault-note p {
+      color: var(--ink);
+      max-width: none;
+      margin-bottom: 6px;
+    }
+
+    .fault-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .fault-title {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    /* Clean key-value spec grid */
+    .spec-list {
+      margin: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .spec-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .spec-row dt {
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .spec-row dd {
+      margin: 0;
+      font-size: var(--text-body);
+      font-weight: 500;
+      color: var(--ink);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .serial-code {
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--line-strong);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      line-height: 1.2;
+      padding: 4px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease), border-color 160ms var(--ease), color 160ms var(--ease);
+    }
+
+    .copy-btn:hover {
+      background: #e3e8ef;
+      border-color: var(--ink-secondary);
+    }
+
+    .copy-btn[data-copied="true"] {
+      background: var(--ok-soft);
+      border-color: var(--ok);
+      color: var(--ok);
+    }
+
+    /* Lockout log table (stacks cleanly on narrow phones, aligns as table on tablet/desktop) */
+    .log-list {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 18px;
+    }
+
+    .log-list thead {
+      display: none;
+    }
+
+    .log-list tbody tr {
+      display: block;
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .log-list tbody tr:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .log-list td {
+      display: block;
+      padding: 2px 0;
+      font-size: var(--text-body);
+      color: var(--ink-secondary);
+      vertical-align: top;
+    }
+
+    .log-when {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .log-meta {
+      font-size: var(--text-sm);
+      color: var(--muted);
+    }
+
+    .status-lockout {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .status-retry {
+      color: #9a3412;
+      font-weight: 600;
+    }
+
+    .baseline-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 16px;
+      padding: 14px 16px;
+      background: var(--surface-subtle);
+      border-radius: 6px;
+      margin-top: 16px;
+    }
+
+    .baseline-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .baseline-label {
+      font-size: var(--text-sm);
+      color: var(--muted);
+    }
+
+    .baseline-val {
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Photo grid */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .photo-item {
+      margin: 0;
+    }
+
+    .photo-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #111827;
+      cursor: zoom-in;
+      aspect-ratio: 4 / 3;
+      transition: border-color 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .photo-trigger:hover {
+      border-color: var(--accent);
+    }
+
+    .photo-trigger img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-item figcaption {
+      margin-top: 8px;
+    }
+
+    .photo-title {
+      display: block;
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .photo-desc {
+      display: block;
+      font-size: var(--text-sm);
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* Interactive field checklist */
+    .checklist {
+      list-style: none;
+      margin: 14px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .checklist li {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .check-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 4px;
+      cursor: pointer;
+    }
+
+    .check-label input[type="checkbox"] {
+      flex: 0 0 auto;
+      width: 20px;
+      height: 20px;
+      margin-top: 2px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .check-text {
+      flex: 1;
+      color: var(--ink-secondary);
+      transition: color 160ms var(--ease), opacity 160ms var(--ease);
+    }
+
+    .check-text strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .check-label input:checked + .check-text {
+      opacity: 0.62;
+      text-decoration: line-through;
+    }
+
+    .check-progress {
+      font-size: var(--text-sm);
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    /* Clean disclosure blocks for secondary reference */
+    .ref-list {
+      margin: 12px 0 0;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+    }
+
+    .ref-list li {
+      margin-bottom: 8px;
+      max-width: 65ch;
+    }
+
+    .ref-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    details.ref-group {
+      border-top: 1px solid var(--line);
+      padding: 12px 0;
+    }
+
+    details.ref-group:last-of-type {
+      border-bottom: 1px solid var(--line);
+    }
+
+    details.ref-group summary {
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    details.ref-group summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.ref-group summary::after {
+      content: "+";
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--muted);
+      line-height: 1;
+    }
+
+    details.ref-group[open] summary::after {
+      content: "\2212";
+    }
+
+    .ref-body {
+      padding-top: 12px;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 18px;
+      padding: 0 4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: var(--text-sm);
+      color: var(--muted);
+    }
+
+    .print-btn {
+      appearance: none;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease), border-color 160ms var(--ease);
+    }
+
+    .print-btn:hover {
+      background: #273244;
+      border-color: #273244;
+    }
+
+    /* Fullscreen Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: #0d1117;
+      display: flex;
+      flex-direction: column;
+      padding: env(safe-area-inset-top, 12px) 16px env(safe-area-inset-bottom, 16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms var(--ease);
+    }
+
+    .lightbox[aria-hidden="false"] {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 0;
+      color: #ffffff;
+    }
+
+    .lightbox-counter {
+      font-size: var(--text-sm);
+      color: #d1d5db;
+    }
+
+    .lightbox-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lightbox-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 160ms var(--ease);
+    }
+
+    .lightbox-btn:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .lightbox-stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+
+    .lightbox-caption {
+      padding: 12px 0 4px;
+      text-align: center;
+      color: #f3f4f6;
+      font-size: var(--text-sm);
+      max-width: 68ch;
+      margin: 0 auto;
+    }
+
+    .lightbox-nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding-top: 10px;
+    }
+
+    /* Desktop / tablet scaling */
+    @media (min-width: 640px) {
+      .topbar-inner {
+        padding: 0 24px;
+      }
+
+      .brand {
+        font-size: 1.05rem;
+      }
+
+      .brand-extra {
+        display: inline;
+      }
+
+      .nav-links {
+        justify-content: flex-end;
+        gap: 18px;
+      }
+
+      .page {
+        padding: 28px 24px 64px;
+      }
+
+      .section {
+        padding: 28px 32px;
+      }
+
+      .spec-row {
+        grid-template-columns: 210px 1fr;
+        gap: 16px;
+        align-items: baseline;
+      }
+
+      .photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .baseline-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .log-list thead {
+        display: table-header-group;
+      }
+
+      .log-list th {
+        text-align: left;
+        font-size: var(--text-sm);
+        font-weight: 600;
+        color: var(--muted);
+        padding: 8px 10px 8px 0;
+        border-bottom: 1px solid var(--line-strong);
+      }
+
+      .log-list tbody tr {
+        display: table-row;
+        padding: 0;
+      }
+
+      .log-list td {
+        display: table-cell;
+        padding: 10px 10px 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+    }
+
+    @media (min-width: 820px) {
+      .photo-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        transition: none !important;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .topbar, .copy-btn, .print-btn, .lightbox {
+        display: none !important;
+      }
+      .page {
+        max-width: none;
+        padding: 0;
+      }
+      .sheet {
+        border: none;
+      }
+      .section {
+        padding: 14px 0;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#summary">B2HB 199<span class="brand-extra"> Brief</span></a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#lockouts">Lockouts</a>
+        <a href="#photos">Photos</a>
+        <a href="#checklist">Checklist</a>
+        <a href="#site-units">Units</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <article class="sheet">
+      <section class="section" id="summary">
+        <h1>Viessmann B2HB 199 fault brief for Jan 7 service</h1>
+        <p class="meta-line">Prepared Dec 19, 2026 for scheduled service visit on January 7, 2027. Technical diagnostic summary only.</p>
+
+        <div class="fault-note">
+          <p><span class="fault-title">Active fault: Combustion controller EB (detail 194, SCOT calibration not executed).</span> Lockouts have accelerated to roughly daily. After manual unlock, the burner now cycles through 6 to 7 reignite and flame-out attempts before finally holding flame.</p>
+          <p>Most recent lockout started Dec 18 at 3:19 PM ET and lasted 12.5+ hours overnight with 7 of 8 radiant zones calling and the domestic hot water tank cooled to 82.6 F.</p>
+        </div>
+
+        <dl class="spec-list">
+          <div class="spec-row">
+            <dt>Boiler model</dt>
+            <dd>Viessmann Vitodens 200-W B2HB 199 (Part 7554 704)</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Boiler serial number</dt>
+            <dd>
+              <span class="serial-code">7554704901172112</span>
+              <button class="copy-btn" type="button" data-copy="7554704901172112">Copy</button>
+            </dd>
+          </div>
+          <div class="spec-row">
+            <dt>Heat exchanger plate</dt>
+            <dd>
+              <span>Year Built 2024, 31.99 sq ft, S/N <span class="serial-code">758960507479</span></span>
+              <button class="copy-btn" type="button" data-copy="758960507479">Copy</button>
+            </dd>
+          </div>
+          <div class="spec-row">
+            <dt>Operating counters</dt>
+            <dd>20,295 operating hours, 61,324 lifetime burner starts (Dec 19)</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Fuel and rating</dt>
+            <dd>Natural Gas, 32,000 to 199,000 Btu/h input (supply spec 4 to 14 "w.c.)</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Combustion air and flue</dt>
+            <dd>Open indoor room-air intake stub on top of boiler; gray exhaust flue rises up-left through two elbows into ceiling joist bay</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Observed site conditions</dt>
+            <dd>All 3 snowmelt boilers are OFF (no concurrent snowmelt gas draw). Exterior openings are clear of snow and debris.</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Display clock note</dt>
+            <dd>Boiler screen read 05:55 Fr 18.12.2026 on Dec 19 (offset from wall clock when inspecting internal fault memory).</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="lockouts">
+        <h2>Verified lockout and failed-start log</h2>
+        <p>Logged from continuous 5-minute boiler telemetry (Dec 10 to Dec 18, Eastern Time). Episodes occurred across mild and cold outdoor temperatures (29.5 F to 50.2 F) during both high-fire domestic hot water transitions and pure space heating.</p>
+
+        <table class="log-list">
+          <thead>
+            <tr>
+              <th>Date and time (ET)</th>
+              <th>Event</th>
+              <th>Outdoor</th>
+              <th>Context before event</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="log-when">Dec 10, 9:02 PM</td>
+              <td><span class="status-lockout">EB lockout (9h+)</span></td>
+              <td>41.4 F</td>
+              <td>Following 55% to 63% modulation and DHW charging transition</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 13, 2:42 AM</td>
+              <td><span class="status-lockout">EB lockout (8h+)</span></td>
+              <td>50.2 F</td>
+              <td>DHW charging transition overnight</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 15, 4:12 PM</td>
+              <td><span class="status-lockout">EB lockout (3h+)</span></td>
+              <td>35.4 F</td>
+              <td>DHW charging transition</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 16, 1:17 PM</td>
+              <td><span class="status-retry">6 failed starts (25 min)</span></td>
+              <td>29.5 F</td>
+              <td>Pure radiant space heating (DHW off); caught flame on attempt 7</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 17, 2:52 PM</td>
+              <td><span class="status-lockout">EB lockout (2h+)</span></td>
+              <td>38.7 F</td>
+              <td>Following 58% to 64% modulation and DHW charging</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 17, 11:52 PM</td>
+              <td><span class="status-lockout">EB lockout (6h+)</span></td>
+              <td>36.9 F</td>
+              <td>Failed start during space heat and DHW transition</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 18, 3:19 PM</td>
+              <td><span class="status-lockout">EB lockout (12.5h+)</span></td>
+              <td>36.9 F</td>
+              <td>3 failed starts right as DHW charging began; tank cooled to 82.6 F</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>10-day normal running baseline (burner on, space heating)</h3>
+        <div class="baseline-grid">
+          <div class="baseline-item">
+            <span class="baseline-label">Boiler vs supply avg</span>
+            <span class="baseline-val">103.1 F / 102.9 F</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Avg modulation</span>
+            <span class="baseline-val">37.8%</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Cycle rate</span>
+            <span class="baseline-val">1.63 starts/hr</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Avg run and curve</span>
+            <span class="baseline-val">17.2 min, 0.6 / 4 K</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="photos">
+        <h2>Mechanical room and nameplate photos</h2>
+        <p>Tap any photo to open full screen. All images are oriented upright and compressed for quick phone loading.</p>
+
+        <div class="photo-grid">
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="0" aria-label="Zoom Vitotronic EB fault screen photo">
+              <img src="photos/eb-fault-screen.jpg" alt="Vitotronic boiler display showing Fault Combustion controller EB" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="photo-title">Active EB fault display</span>
+              <span class="photo-desc">Vitotronic screen reading Fault: Combustion controller EB on Dec 19.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="1" aria-label="Zoom 2024 ASME heat exchanger nameplate photo">
+              <img src="photos/hx-nameplate-2024.jpg" alt="Stainless ASME heat exchanger plate showing Year Built 2024 and serial number 758960507479" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="photo-title">2024 ASME heat exchanger plate</span>
+              <span class="photo-desc">Stamped Year Built 2024, S/N 758960507479, 31.99 sq ft. Prior repair invoice and commissioning measurements are not on file.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="2" aria-label="Zoom open room air combustion intake and gray flue photo">
+              <img src="photos/intake-and-flue.jpg" alt="Top of B2HB 199 showing open black room-air combustion intake stub and gray exhaust vent exiting into ceiling joist bay" loading="lazy" style="object-position: center 78%;">
+            </button>
+            <figcaption>
+              <span class="photo-title">Open room-air intake and exhaust flue</span>
+              <span class="photo-desc">Black combustion air stub draws indoor room air; gray exhaust flue exits up-left through two elbows.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="3" aria-label="Zoom B2HB 199 full rating plate photo">
+              <img src="photos/b2hb199-rating-label.jpg" alt="Viessmann Vitodens 200-W B2HB 199 full rating label showing serial 7554704901172112" loading="lazy" style="object-position: center 22%;">
+            </button>
+            <figcaption>
+              <span class="photo-title">Boiler rating and serial label</span>
+              <span class="photo-desc">Vitodens 200-W B2HB 199, P/N 7554 704, S/N 7554704901172112, Natural Gas 32k to 199k Btu/h.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="4" aria-label="Zoom dual Taco ZVC406-4 zone panels photo">
+              <img src="photos/taco-zone-panels.jpg" alt="Left and right Taco ZVC406-4 zone valve controls with 7 of 8 radiant zones calling" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="photo-title">Dual Taco ZVC406-4 zone panels</span>
+              <span class="photo-desc">7 of 8 house radiant zones calling during the Dec 18 to 19 lockout. Zone map labels visible on both panels.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="5" aria-label="Zoom Taco VT2218 ECM circulator readout photo">
+              <img src="photos/vt2218-circulator.jpg" alt="Taco 00e VT2218 ECM circulator display showing Constant Speed Level 4, 51 Watts, 14 GPM, Supply 69 F, Return 68 F" loading="lazy">
+            </button>
+            <figcaption>
+              <span class="photo-title">Taco 00e VT2218 distribution pump</span>
+              <span class="photo-desc">Constant Speed Level 4, 51 W, 14 GPM, S=69 F / R=68 F while boiler locked out.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="checklist">
+        <h2>Requested on-site checks and measurements</h2>
+        <p>Per Viessmann B2HB service instructions (5680 495-21, p. 80) and installation instructions (p. 19) for EB / detail 194. Tap items to check them off while on site.</p>
+
+        <ul class="checklist" id="tech-checklist">
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="gas-pressure">
+              <span class="check-text"><strong>Static and dynamic gas inlet pressure ("w.c.):</strong> measure at idle, low fire, high fire, and while other house gas appliances run (confirming 4 to 14 "w.c. with no pressure drop at ignition or high fire).</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="ionization">
+              <span class="check-text"><strong>Ionization electrode and SCOT signal:</strong> inspect electrode condition, burner-gauze gap, lead and ground continuity, and record live ionization current during ignition and SCOT calibration.</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="combustion">
+              <span class="check-text"><strong>Combustion analysis and gas valve check:</strong> record O2, CO2, CO, and flue temperature at minimum and maximum input; verify gas-type allocation and gas-valve modulation stability.</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="vent-condensate">
+              <span class="check-text"><strong>Venting, room air, and condensate drain:</strong> check exhaust flue integrity and possible flue-gas recirculation, mechanical room combustion air supply, and condensate trap and drain flow (moisture or condensate backup is currently an unmeasured hypothesis).</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="fault-history">
+              <span class="check-text"><strong>Fault memory and 2024 HX verification:</strong> read internal Vitotronic fault log (accounting for display clock offset) and inspect the 2024 heat-exchanger and burner assembly condition.</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="written-log">
+              <span class="check-text"><strong>Written handover record:</strong> document measured gas pressures, ionization and combustion numbers, any parts replaced, and post-repair calibration results.</span>
+            </label>
+          </li>
+        </ul>
+        <p class="check-progress" id="check-progress" aria-live="polite"></p>
+      </section>
+
+      <section class="section" id="site-units">
+        <h2>System context and other site equipment</h2>
+        <p>Included for reference per Viessmann's request for full site model and serial numbers.</p>
+
+        <details class="ref-group" open>
+          <summary>House radiant distribution and thermostat notes</summary>
+          <div class="ref-body">
+            <ul class="ref-list">
+              <li><strong>8 radiant zones on two Taco ZVC406-4 panels:</strong> Left panel serves Big Garage (Z1), Pantry/Mud/Guest (Z2), 2nd Floor 3 Bedrooms (Z3), Little Garage (Z4). Right panel serves Master Bedroom (Z1), Office (Z2), Kitchen/Great Room (Z3), Sunroom (Z4).</li>
+              <li><strong>Hybrid forced air:</strong> Three Trane gas furnaces cover the main living zones as auxiliary heat. Sunroom, Mudroom, Big Garage, and Little Garage are radiant-only.</li>
+              <li><strong>Thermostat baseline note:</strong> Honeywell Prestige IAQ RedLINK controls (Resideo 68-0311-10, p. 37 lists 3 CPH for hot-water radiant). Actual installed CPH and backup differential settings across stations 03 to 08 have not yet been read back at the walls.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="ref-group">
+          <summary>Snowmelt boilers (3 units, currently OFF) and Tekmar controls</summary>
+          <div class="ref-body">
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Snowmelt boiler 1</dt>
+                <dd>
+                  <span>Vitodens 200-W B2HA 530, S/N <span class="serial-code">7510836901063117</span></span>
+                  <button class="copy-btn" type="button" data-copy="7510836901063117">Copy</button>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt>Snowmelt boiler 2</dt>
+                <dd>
+                  <span>S/N <span class="serial-code">7510836901018117</span> (model field cropped in photo)</span>
+                  <button class="copy-btn" type="button" data-copy="7510836901018117">Copy</button>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt>Snowmelt boiler 3</dt>
+                <dd>
+                  <span>S/N <span class="serial-code">7510836901062110</span> (model field cropped in photo)</span>
+                  <button class="copy-btn" type="button" data-copy="7510836901062110">Copy</button>
+                </dd>
+              </div>
+              <div class="spec-row">
+                <dt>Tekmar snowmelt controls</dt>
+                <dd>Tekmar tN4 Gateway 482 / RS 232 confirmed, plus 5 additional Tekmar control modules (exact models and cascade staging to confirm on site)</dd>
+              </div>
+            </dl>
+          </div>
+        </details>
+
+        <details class="ref-group">
+          <summary>Longer-term evaluation items (after EB is stabilized)</summary>
+          <div class="ref-body">
+            <ul class="ref-list">
+              <li>Coordinating radiant primary heating cleanly with the three auxiliary Trane forced-air units.</li>
+              <li>Evaluating house boiler long-term plan (repair vs. replacement, or whether reusing one snowmelt boiler is feasible).</li>
+              <li>Driveway snowmelt zoning assessment (single circular arm and splitting the dog-area zone from the shared open porch).</li>
+              <li>Independent summer-capable radiant control for bathroom/shower floor loops.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </article>
+
+    <footer class="footer">
+      <span>Diagnostic reference sheet for January 7, 2027 service visit.</span>
+      <button class="print-btn" type="button" onclick="window.print()">Print or save PDF</button>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Enlarged boiler photo">
+    <div class="lightbox-bar">
+      <span class="lightbox-counter" id="lb-counter"></span>
+      <div class="lightbox-actions">
+        <a class="lightbox-btn" id="lb-open" href="#" target="_blank" rel="noopener">Open full image</a>
+        <button class="lightbox-btn" type="button" id="lb-close">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lb-stage">
+      <img id="lb-img" src="" alt="">
+    </div>
+    <p class="lightbox-caption" id="lb-caption"></p>
+    <div class="lightbox-nav">
+      <button class="lightbox-btn" type="button" id="lb-prev">Previous</button>
+      <button class="lightbox-btn" type="button" id="lb-next">Next</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Tap-to-copy serial numbers
+      document.querySelectorAll('.copy-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var val = btn.getAttribute('data-copy');
+          if (!val) return;
+          var done = function () {
+            btn.setAttribute('data-copied', 'true');
+            btn.textContent = 'Copied';
+            setTimeout(function () {
+              btn.removeAttribute('data-copied');
+              btn.textContent = 'Copy';
+            }, 1600);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(val).then(done).catch(done);
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = val;
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            done();
+          }
+        });
+      });
+
+      // Local checklist state on technician's phone
+      var boxes = Array.from(document.querySelectorAll('#tech-checklist input[type="checkbox"]'));
+      var progressEl = document.getElementById('check-progress');
+      var storageKey = 'b2hb199_jan7_checks_v1';
+
+      function saveChecks() {
+        var state = {};
+        boxes.forEach(function (b) { state[b.dataset.key] = b.checked; });
+        try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch (e) {}
+      }
+
+      function updateProgress() {
+        var count = boxes.filter(function (b) { return b.checked; }).length;
+        progressEl.textContent = count + ' of ' + boxes.length + ' checks marked on this device.';
+      }
+
+      try {
+        var saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+        boxes.forEach(function (b) {
+          if (saved[b.dataset.key]) b.checked = true;
+        });
+      } catch (e) {}
+
+      boxes.forEach(function (b) {
+        b.addEventListener('change', function () {
+          saveChecks();
+          updateProgress();
+        });
+      });
+      updateProgress();
+
+      // Tap-to-zoom photo lightbox
+      var triggers = Array.from(document.querySelectorAll('.photo-trigger'));
+      var photos = triggers.map(function (t) {
+        var img = t.querySelector('img');
+        var item = t.closest('.photo-item');
+        var title = item.querySelector('.photo-title').textContent;
+        var desc = item.querySelector('.photo-desc').textContent;
+        return { src: img.getAttribute('src'), alt: img.getAttribute('alt'), caption: title + ': ' + desc };
+      });
+
+      var lb = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lb-img');
+      var lbCaption = document.getElementById('lb-caption');
+      var lbCounter = document.getElementById('lb-counter');
+      var lbOpen = document.getElementById('lb-open');
+      var activeIdx = 0;
+
+      function showPhoto(idx) {
+        activeIdx = (idx + photos.length) % photos.length;
+        var p = photos[activeIdx];
+        lbImg.src = p.src;
+        lbImg.alt = p.alt;
+        lbCaption.textContent = p.caption;
+        lbCounter.textContent = 'Photo ' + (activeIdx + 1) + ' of ' + photos.length;
+        lbOpen.href = p.src;
+      }
+
+      function openLb(idx) {
+        showPhoto(idx);
+        lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        document.getElementById('lb-close').focus();
+      }
+
+      function closeLb() {
+        lb.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (triggers[activeIdx]) triggers[activeIdx].focus();
+      }
+
+      triggers.forEach(function (t) {
+        t.addEventListener('click', function () {
+          openLb(parseInt(t.dataset.index, 10) || 0);
+        });
+      });
+
+      document.getElementById('lb-close').addEventListener('click', closeLb);
+      document.getElementById('lb-prev').addEventListener('click', function () { showPhoto(activeIdx - 1); });
+      document.getElementById('lb-next').addEventListener('click', function () { showPhoto(activeIdx + 1); });
+      document.getElementById('lb-stage').addEventListener('click', function (e) {
+        if (e.target === e.currentTarget) closeLb();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (lb.getAttribute('aria-hidden') === 'true') return;
+        if (e.key === 'Escape') closeLb();
+        if (e.key === 'ArrowLeft') showPhoto(activeIdx - 1);
+        if (e.key === 'ArrowRight') showPhoto(activeIdx + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
