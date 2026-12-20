@@ -770,11 +770,11 @@
     <article class="sheet">
       <section class="section" id="summary">
         <h1>Viessmann B2HB 199 fault brief for Jan 7 service</h1>
-        <p class="meta-line">Prepared Dec 19, 2026 for scheduled service visit on January 7, 2027. Technical diagnostic summary only.</p>
+        <p class="meta-line">Updated Dec 20, 2026 for scheduled service visit on January 7, 2027. Technical diagnostic summary only.</p>
 
         <div class="fault-note">
-          <p><span class="fault-title">Active fault: Combustion controller EB (detail 194, SCOT calibration not executed).</span> Lockouts have accelerated to roughly daily. After manual unlock, the burner now cycles through 6 to 7 reignite and flame-out attempts before finally holding flame.</p>
-          <p>Most recent lockout started Dec 18 at 3:19 PM ET and lasted 12.5+ hours overnight with 7 of 8 radiant zones calling and the domestic hot water tank cooled to 82.6 F.</p>
+          <p><span class="fault-title">Active fault: Combustion controller EB (detail 194, SCOT calibration not executed).</span> Lockouts have accelerated to roughly daily. After manual unlock, the burner cycles through 6 to 7 reignite and flame-out attempts before holding flame.</p>
+          <p><strong>Key Dec 20 update (DHW-only):</strong> Even after turning radiant space heating completely off (boiler running DHW-only since Dec 19, supply pipe at 71.6 F, outside 43.3 F), the boiler threw <strong>EB again on Dec 20 at 4:04 PM ET</strong> after 27 hours during a DHW tank recharge (107.4 F) — ruling out space-heating loop demand as the root cause.</p>
         </div>
 
         <dl class="spec-list">
@@ -821,7 +821,7 @@
 
       <section class="section" id="lockouts">
         <h2>Verified lockout and failed-start log</h2>
-        <p>Logged from continuous 5-minute boiler telemetry (Dec 10 to Dec 18, Eastern Time). Episodes occurred across mild and cold outdoor temperatures (29.5 F to 50.2 F) during both high-fire domestic hot water transitions and pure space heating.</p>
+        <p>Logged from continuous 5-minute boiler telemetry (Dec 10 to Dec 20, Eastern Time). Episodes occurred across mild and cold outdoor temperatures (29.5 F to 50.2 F) during combined space-heat/DHW operation, pure space heating, and DHW-only operation with radiant turned off.</p>
 
         <table class="log-list">
           <thead>
@@ -874,6 +874,12 @@
               <td><span class="status-lockout">EB lockout (12.5h+)</span></td>
               <td>36.9 F</td>
               <td>3 failed starts right as DHW charging began; tank cooled to 82.6 F</td>
+            </tr>
+            <tr>
+              <td class="log-when">Dec 20, 4:04 PM</td>
+              <td><span class="status-lockout">EB lockout (DHW-only)</span></td>
+              <td>43.3 F</td>
+              <td>Radiant space heating OFF (supply 71.6 F); ran 27h on DHW-only then threw EB during DHW tank recharge at 107.4 F</td>
             </tr>
           </tbody>
         </table>
@@ -1020,8 +1026,8 @@
           <div class="ref-body">
             <ul class="ref-list">
               <li><strong>8 radiant zones on two Taco ZVC406-4 panels:</strong> Left panel serves Big Garage (Z1), Pantry/Mud/Guest (Z2), 2nd Floor 3 Bedrooms (Z3), Little Garage (Z4). Right panel serves Master Bedroom (Z1), Office (Z2), Kitchen/Great Room (Z3), Sunroom (Z4).</li>
-              <li><strong>Hybrid forced air:</strong> Three Trane gas furnaces cover the main living zones as auxiliary heat. Sunroom, Mudroom, Big Garage, and Little Garage are radiant-only.</li>
-              <li><strong>Thermostat baseline note:</strong> Honeywell Prestige IAQ RedLINK controls (Resideo 68-0311-10, p. 37 lists 3 CPH for hot-water radiant). Actual installed CPH and backup differential settings across stations 03 to 08 have not yet been read back at the walls.</li>
+              <li><strong>Interim operating mode (Dec 19 to Jan 7):</strong> Boiler kept on DHW-only while the three Trane forced-air furnaces carry the main house zones. (Sunroom, Mudroom, and two garages are radiant-only.)</li>
+              <li><strong>Thermostat baseline note:</strong> Honeywell Prestige IAQ RedLINK controls (Resideo 68-0311-10, p. 37 lists 3 CPH for hot-water radiant). Station 05 (1st Floor) is on the 3 CPH radiant + 2-stage gas backup profile; remaining stations await post-Jan 7 wall readback and commissioning once EB is resolved.</li>
             </ul>
           </div>
         </details>
