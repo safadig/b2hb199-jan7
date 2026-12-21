@@ -770,11 +770,11 @@
     <article class="sheet">
       <section class="section" id="summary">
         <h1>Viessmann B2HB 199 fault brief for Jan 7 service</h1>
-        <p class="meta-line">Updated Dec 20, 2026 for scheduled service visit on January 7, 2027. Technical diagnostic summary only.</p>
+        <p class="meta-line">Updated Dec 21, 2026 for scheduled service visit on January 7, 2027. Technical diagnostic summary only.</p>
 
         <div class="fault-note">
-          <p><span class="fault-title">Active fault: Combustion controller EB (detail 194, SCOT calibration not executed).</span> Lockouts have accelerated to roughly daily. After manual unlock, the burner cycles through 6 to 7 reignite and flame-out attempts before holding flame.</p>
-          <p><strong>Key Dec 20 update (DHW-only):</strong> Even after turning radiant space heating completely off (boiler running DHW-only since Dec 19, supply pipe at 71.6 F, outside 43.3 F), the boiler threw <strong>EB again on Dec 20 at 4:04 PM ET</strong> after 27 hours during a DHW tank recharge (107.4 F) — ruling out space-heating loop demand as the root cause.</p>
+          <p><span class="fault-title">Active fault: Combustion controller EB (detail 194, SCOT calibration not executed).</span> Lockouts have accelerated to roughly daily. After manual unlock, the burner cycles through repeated reignite and flame-out attempts before holding flame (6 to 7 attempts when radiant was active; 3 attempts on Dec 21 morning reset in DHW-only mode).</p>
+          <p><strong>Key Dec 20–21 update (DHW-only):</strong> Even after turning radiant space heating completely off (boiler running DHW-only since Dec 19, supply pipe 69–72 F, outside 43.3 F), the boiler threw <strong>EB again on Dec 20 at 4:04 PM ET</strong> after 27 hours during a DHW tank recharge (107.4 F) — ruling out space-heating loop demand as the root cause. Manual unlock on Dec 21 at ~5:56 AM ET still took 3 flame attempts before lighting.</p>
         </div>
 
         <dl class="spec-list">
@@ -877,9 +877,9 @@
             </tr>
             <tr>
               <td class="log-when">Dec 20, 4:04 PM</td>
-              <td><span class="status-lockout">EB lockout (DHW-only)</span></td>
+              <td><span class="status-lockout">EB lockout (13.9h, DHW-only)</span></td>
               <td>43.3 F</td>
-              <td>Radiant space heating OFF (supply 71.6 F); ran 27h on DHW-only then threw EB during DHW tank recharge at 107.4 F</td>
+              <td>Radiant OFF (supply 71.6 F); ran 27h on DHW-only then threw EB during tank recharge (107.4 F). Reset Dec 21 5:56 AM ET (tank 90.1 F) took 3 flame attempts before staying lit.</td>
             </tr>
           </tbody>
         </table>
