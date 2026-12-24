@@ -806,7 +806,7 @@
           </div>
           <div class="spec-row">
             <dt>Combustion air and flue</dt>
-            <dd>Open indoor room-air intake stub on top of boiler; gray/black 3" PPs exhaust exits horizontally straight out the exterior stone wall with a molded radial end screen and no wind tee/deflector (owner reports issues often coincide with windy cold fronts).</dd>
+            <dd>Open indoor room-air intake stub on top of boiler; gray/black 3" PPs exhaust exits horizontally straight out the <strong>East exterior wall</strong> (neighboring house ~20 ft to the east, forming a leeward wind-tunnel corridor) with a molded radial end screen and no wind tee/deflector.</dd>
           </div>
           <div class="spec-row">
             <dt>Observed site conditions</dt>
@@ -829,6 +829,7 @@
               <th>Date and time (ET)</th>
               <th>Event</th>
               <th>Outdoor</th>
+              <th>Wind / Gust (43617)</th>
               <th>Context before event</th>
             </tr>
           </thead>
@@ -837,58 +838,69 @@
               <td class="log-when">Dec 10, 9:02 PM</td>
               <td><span class="status-lockout">EB lockout (9h+)</span></td>
               <td>41.4 F</td>
+              <td>NW 4.8 / 7.6 mph</td>
               <td>Following 55% to 63% modulation and DHW charging transition</td>
             </tr>
             <tr>
               <td class="log-when">Dec 13, 2:42 AM</td>
               <td><span class="status-lockout">EB lockout (8h+)</span></td>
               <td>50.2 F</td>
-              <td>DHW charging transition overnight</td>
+              <td><strong>SSW 15.9 / 42.5 mph</strong></td>
+              <td>DHW charging transition overnight during gale-force gusts</td>
             </tr>
             <tr>
               <td class="log-when">Dec 15, 4:12 PM</td>
               <td><span class="status-lockout">EB lockout (3h+)</span></td>
               <td>35.4 F</td>
+              <td>W 7.8 / 16.3 mph</td>
               <td>DHW charging transition</td>
             </tr>
             <tr>
               <td class="log-when">Dec 16, 1:17 PM</td>
               <td><span class="status-retry">6 failed starts (25 min)</span></td>
               <td>29.5 F</td>
+              <td>WSW 10.5 / 18.8 mph</td>
               <td>Pure radiant space heating (DHW off); caught flame on attempt 7</td>
             </tr>
             <tr>
               <td class="log-when">Dec 17, 2:52 PM</td>
               <td><span class="status-lockout">EB lockout (2h+)</span></td>
               <td>38.7 F</td>
+              <td>SSW 7.7 / 12.3 mph</td>
               <td>Following 58% to 64% modulation and DHW charging</td>
             </tr>
             <tr>
               <td class="log-when">Dec 17, 11:52 PM</td>
               <td><span class="status-lockout">EB lockout (6h+)</span></td>
               <td>36.9 F</td>
+              <td>W 7.9 / 20.8 mph</td>
               <td>Failed start during space heat and DHW transition</td>
             </tr>
             <tr>
               <td class="log-when">Dec 18, 3:19 PM</td>
               <td><span class="status-lockout">EB lockout (12.5h+)</span></td>
               <td>36.9 F</td>
+              <td>WNW 10.8 / 17.0 mph</td>
               <td>3 failed starts right as DHW charging began; tank cooled to 82.6 F</td>
             </tr>
             <tr>
               <td class="log-when">Dec 20, 4:04 PM</td>
               <td><span class="status-lockout">EB lockout (13.9h, DHW-only)</span></td>
               <td>43.3 F</td>
+              <td>SSW 7.2 / 20.1 mph</td>
               <td>Radiant OFF (supply 71.6 F); ran 27h on DHW-only then threw EB during tank recharge (107.4 F). Reset Dec 21 5:56 AM ET (tank 90.1 F) took 3 flame attempts before staying lit.</td>
             </tr>
             <tr>
               <td class="log-when">Dec 24, 6:45 AM</td>
               <td><span class="status-lockout">EB lockout (7.6h, DHW-only)</span></td>
               <td>33.3 F</td>
+              <td><strong>WSW 19.2 / 34.2 mph</strong> (KTOL 23 / 34–41)</td>
               <td>Ran cleanly 72.8h across warm stretch (47–55 F). Windy cold front plunged 55 F to 33 F overnight; threw EB on DHW recharge (109 F) 102 sec after 1st Fl Furnace #1 (High Fire) and Master/Office Furnace #3 were simultaneously firing (radiant OFF, supply 67.8 F). Reset ~2:20 PM ET lit cleanly (tank recovering from 89.1 F).</td>
             </tr>
           </tbody>
         </table>
+
+        <p class="log-meta"><strong>Wind &amp; East-wall corridor correlation (ZIP 43617 + NWS KTOL):</strong> All <strong>9 of 9 (100%)</strong> verified events occurred with wind from the <strong>SSW–W–NW (199°–306°)</strong> sector (vs. 58.3% of all Dec 10–24 hours and only 22.2% during the clean 72.8h Dec 21–23 run), including 42.5 mph gusts during the mild 50.2 F Dec 13 lockout and 34–41 mph KTOL gusts during the Dec 24 cold front. Because the 3" exhaust exits low on the <strong>East wall (~20 ft from the neighboring house)</strong> while combustion air draws indoors from the basement, westerly gusts can create turbulent leeward suction/pressure swings across the flue. Note that Dec 10 and Dec 17 (2:52 PM) also tripped in lighter 8–12 mph gusts and resets still require 3–7 attempts, pointing to a narrow underlying SCOT/combustion/gas margin compounded by unbalanced leeward wind exposure.</p>
 
         <h3>10-day normal running baseline (burner on, space heating)</h3>
         <div class="baseline-grid">
@@ -1001,8 +1013,8 @@
               <img src="photos/outdoor-b2hb-exhaust.jpg" alt="Exterior black 3 inch polypropylene horizontal sidewall exhaust pipe steaming with molded radial end screen beside white irrigation backflow preventer" loading="lazy" style="object-position: center 14%;">
             </button>
             <figcaption>
-              <span class="photo-title">Exterior B2HB 199 sidewall exhaust</span>
-              <span class="photo-desc">Straight horizontal 3" black PPs exhaust with radial screen and no wind deflector, paired with open indoor room-air intake.</span>
+              <span class="photo-title">Exterior B2HB 199 East-wall sidewall exhaust</span>
+              <span class="photo-desc">Straight horizontal 3" black PPs exhaust with radial screen on East wall (~20 ft from neighboring house; leeward wind-tunnel corridor), paired with open indoor room-air intake.</span>
             </figcaption>
           </figure>
         </div>
@@ -1040,7 +1052,7 @@
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="vent-condensate">
-              <span class="check-text"><strong>Wind exposure, unbalanced room-air intake, flue screen, and condensate drain:</strong> evaluate the straight horizontal 3" black PPs exhaust with radial screen (no wind deflector) paired with open indoor room-air intake — assess wind backpressure during gusts, possible screen icing/moisture restriction, piping balanced 2-pipe/concentric outdoor combustion air or a wind-resistant termination, and condensate trap/drain flow.</span>
+              <span class="check-text"><strong>East-wall 20-ft corridor wind exposure, unbalanced room-air intake, flue screen, and condensate drain:</strong> evaluate the straight horizontal 3" black PPs exhaust with radial screen on the East wall (~20 ft from the neighboring house — 9/9 events occurred during SSW–W–NW leeward wind/gusts) paired with open indoor room-air intake — assess piping balanced 2-pipe/concentric outdoor combustion air to the same East wall (or a Viessmann-approved wind-resistant termination), screen icing/moisture restriction, and condensate trap/drain flow.</span>
             </label>
           </li>
           <li>
