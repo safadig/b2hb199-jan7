@@ -801,12 +801,12 @@
             <dd>20,295 operating hours, 61,324 lifetime burner starts (Dec 19)</dd>
           </div>
           <div class="spec-row">
-            <dt>Fuel and rating</dt>
-            <dd>Natural Gas, 32,000 to 199,000 Btu/h input (supply spec 4 to 14 "w.c.)</dd>
+            <dt>Gas service and piping</dt>
+            <dd>Natural Gas, 32,000 to 199,000 Btu/h input (spec 4 to 14 "w.c.). Commercial American Meter AL-1400 (1,400 CFH @ 1/2" diff, 3,000 CFH @ 2" diff) with outdoor Model 1813B2 regulator (1/4" orifice, 7 "w.c. tag) feeding a 2" steel main (no local 2-psi step-down regulators) to a 1" black-iron branch (shared with standby Generac 22kW, idle) and 3/4" boiler drop with yellow WATTS valve and 3/4" capped drip leg.</dd>
           </div>
           <div class="spec-row">
             <dt>Combustion air and flue</dt>
-            <dd>Open indoor room-air intake stub on top of boiler; gray exhaust flue rises up-left through two elbows into ceiling joist bay</dd>
+            <dd>Open indoor room-air intake stub on top of boiler; gray/black 3" PPs exhaust exits horizontally straight out the exterior stone wall with a molded radial end screen and no wind tee/deflector (owner reports issues often coincide with windy cold fronts).</dd>
           </div>
           <div class="spec-row">
             <dt>Observed site conditions</dt>
@@ -883,9 +883,9 @@
             </tr>
             <tr>
               <td class="log-when">Dec 24, 6:45 AM</td>
-              <td><span class="status-lockout">EB lockout (DHW-only, cold front)</span></td>
+              <td><span class="status-lockout">EB lockout (7.6h, DHW-only)</span></td>
               <td>33.3 F</td>
-              <td>Ran cleanly 72.8h across warm stretch (47–55 F). Cold front plunged 55 F to 33 F overnight; threw EB on DHW recharge (109 F) 102 sec after 1st Fl Furnace #1 (High Fire) and Master/Office Furnace #3 were simultaneously firing (radiant OFF, supply 67.8 F).</td>
+              <td>Ran cleanly 72.8h across warm stretch (47–55 F). Windy cold front plunged 55 F to 33 F overnight; threw EB on DHW recharge (109 F) 102 sec after 1st Fl Furnace #1 (High Fire) and Master/Office Furnace #3 were simultaneously firing (radiant OFF, supply 67.8 F). Reset ~2:20 PM ET lit cleanly (tank recovering from 89.1 F).</td>
             </tr>
           </tbody>
         </table>
@@ -975,6 +975,36 @@
               <span class="photo-desc">Constant Speed Level 4, 51 W, 14 GPM, S=69 F / R=68 F while boiler locked out.</span>
             </figcaption>
           </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="6" aria-label="Zoom outdoor AL-1400 gas meter and 1813B2 7 inch w.c. regulator photo">
+              <img src="photos/gas-meter-regulator.jpg" alt="Outdoor commercial American Meter AL-1400 gas meter and Model 1813B2 low-pressure 7 inch w.c. utility regulator feeding 2 inch main" loading="lazy" style="object-position: center 42%;">
+            </button>
+            <figcaption>
+              <span class="photo-title">Outdoor AL-1400 meter and 1813B2 regulator</span>
+              <span class="photo-desc">Commercial 1,400–3,000 CFH meter with single outdoor 1813B2 regulator (1/4" orifice, 7 "w.c. tag) feeding a 2" main.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="7" aria-label="Zoom 3/4 inch black iron boiler gas drop and drip leg photo">
+              <img src="photos/boiler-gas-drop-dripleg.jpg" alt="3/4 inch black iron gas drop beside B2HB 199 showing yellow WATTS ball valve, union, and capped 3/4 inch sediment drip leg" loading="lazy" style="object-position: center 58%;">
+            </button>
+            <figcaption>
+              <span class="photo-title">Boiler 3/4" gas drop and drip leg</span>
+              <span class="photo-desc">Fed off a 1" black-iron branch; 3/4" capped sediment trap right below the yellow WATTS valve provides a no-cut pressure test point.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="photo-item">
+            <button class="photo-trigger" type="button" data-index="8" aria-label="Zoom exterior black 3 inch PPs B2HB 199 sidewall exhaust termination photo">
+              <img src="photos/outdoor-b2hb-exhaust.jpg" alt="Exterior black 3 inch polypropylene horizontal sidewall exhaust pipe steaming with molded radial end screen beside white irrigation backflow preventer" loading="lazy" style="object-position: center 14%;">
+            </button>
+            <figcaption>
+              <span class="photo-title">Exterior B2HB 199 sidewall exhaust</span>
+              <span class="photo-desc">Straight horizontal 3" black PPs exhaust with radial screen and no wind deflector, paired with open indoor room-air intake.</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -986,13 +1016,13 @@
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="gas-pressure">
-              <span class="check-text"><strong>Two-point static and dynamic gas inlet pressure ("w.c.):</strong> measure both at the B2HB 199 gas-valve inlet <em>and</em> upstream at the utility meter / ahead of any 2-psi step-down regulator — at idle, B2HB 199 alone at 100% high fire, and simultaneously with all 3 house Trane furnaces firing (~450–500k Btu/h) to confirm 4 to 14 "w.c. with no droop at ignition or high fire (separates local house regulator/piping from cold-weather utility regulator droop).</span>
+              <span class="check-text"><strong>Two-point static and dynamic gas inlet pressure ("w.c.):</strong> measure both at the B2HB 199 gas-valve inlet <em>and</em> upstream near the 2" main / outdoor 1813B2 (7 "w.c.) meter outlet — at idle, B2HB 199 alone at 100% high fire, and simultaneously with all 3 house Trane furnaces firing (~450–500k Btu/h) to confirm 4 to 14 "w.c. with no droop at ignition or high fire (separates 1"→3/4" branch loss from outdoor utility 1813B2 regulator droop).</span>
             </label>
           </li>
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="gas-test-tee">
-              <span class="check-text"><strong>Permanent gas pressure test port (requested add-on):</strong> install a permanent 1/4" NPT test tee with a rated brass isolation valve upstream of the B2HB 199 shutoff for future visual gauge or continuous pressure logging.</span>
+              <span class="check-text"><strong>Permanent gas pressure test port (requested add-on):</strong> install a permanent 1/4" NPT test port with a rated brass isolation valve at the existing 3/4" drip-leg cap beside the B2HB 199 (no pipe cutting) for future gauge or continuous pressure logging.</span>
             </label>
           </li>
           <li>
@@ -1010,7 +1040,7 @@
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="vent-condensate">
-              <span class="check-text"><strong>Venting, room air, and condensate drain:</strong> check exhaust flue integrity and possible flue-gas recirculation, mechanical room combustion air supply, and condensate trap and drain flow (moisture or condensate backup is currently an unmeasured hypothesis).</span>
+              <span class="check-text"><strong>Wind exposure, unbalanced room-air intake, flue screen, and condensate drain:</strong> evaluate the straight horizontal 3" black PPs exhaust with radial screen (no wind deflector) paired with open indoor room-air intake — assess wind backpressure during gusts, possible screen icing/moisture restriction, piping balanced 2-pipe/concentric outdoor combustion air or a wind-resistant termination, and condensate trap/drain flow.</span>
             </label>
           </li>
           <li>
