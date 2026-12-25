@@ -774,7 +774,8 @@
 
         <div class="fault-note">
           <p><span class="fault-title">Active fault: Combustion controller EB (detail 194, SCOT calibration not executed).</span> After manual unlock, the burner cycles through repeated reignite and flame-out attempts before holding flame (6 to 7 attempts when radiant was active; 3 attempts on Dec 21 morning reset in DHW-only mode).</p>
-          <p><strong>Key Dec 20–24 updates (DHW-only + cold-front / concurrent gas load pattern):</strong> Even with radiant space heating turned completely off since Dec 19 (supply pipe 68–72 F), the boiler threw <strong>EB on Dec 20 at 4:04 PM ET</strong> (27h run, outside 43.3 F), ran cleanly for <strong>72.8 hours across three mild days (47–55 F)</strong>, and then threw <strong>EB again on Dec 24 at 6:45 AM ET</strong> right as a sharp cold front dropped outdoor temperature from 55 F to 33 F and <strong>two house Trane furnaces (1st Floor High Fire + Master/Office)</strong> were firing simultaneously 102 seconds before DHW ignition.</p>
+          <p><strong>7-month record (May 13 – Dec 24, 2026: 23 total lockouts, 100% EB):</strong> Boiler logs show EB also fired repeatedly during <strong>calm, warm summer and fall weather (55–82 F, 2–6 mph N/E/S winds)</strong> — including Jun 9 (74.6 F), Jul 12 (81.7 F), <strong>3&times; in 42 min on Sep 17 (71.6 F)</strong>, and Oct 14/21 (68.3 F / 54.7 F) — with zero furnaces, radiant zones, snowmelt boilers, or winter wind present. This points to an <strong>internal B2HB 199 SCOT / ionization / gas-valve / combustion defect as Priority #1</strong>, with higher December frequency (8 in Dec vs. 1/mo in summer) driven primarily by higher winter burner-start volume.</p>
+          <p><strong>Recent Dec 20–24 updates (DHW-only):</strong> With radiant space heating turned completely off since Dec 19 (supply pipe 68–72 F), the boiler threw <strong>EB on Dec 20 at 4:04 PM ET</strong> (27h run, outside 43.3 F), ran cleanly for <strong>72.8 hours across three mild days (47–55 F)</strong>, and threw <strong>EB again on Dec 24 at 6:45 AM ET</strong> during a sharp windy cold front (55 F to 33 F, 34–41 mph gusts) 102 seconds after two Trane furnaces fired simultaneously — suggesting gusty leeward venting or concurrent gas draw can act as secondary triggers on an already-narrow SCOT margin.</p>
         </div>
 
         <dl class="spec-list">
@@ -821,7 +822,7 @@
 
       <section class="section" id="lockouts">
         <h2>Verified lockout and failed-start log</h2>
-        <p>Logged from continuous 5-minute boiler telemetry (Dec 10 to Dec 24, Eastern Time). Episodes occurred across mild and cold outdoor temperatures (29.5 F to 50.2 F) during combined space-heat/DHW operation, pure space heating, and DHW-only operation with radiant turned off.</p>
+        <p>Detailed 5-minute boiler telemetry (Dec 10 to Dec 24, Eastern Time) plus the full 7-month boiler event log back to May 13, 2026 below. Episodes occurred from <strong>29.5 F winter cold fronts up to 81.7 F calm summer afternoons</strong> across combined space-heat/DHW, pure space heating, and DHW-only operation with radiant and furnaces off.</p>
 
         <table class="log-list">
           <thead>
@@ -900,7 +901,118 @@
           </tbody>
         </table>
 
-        <p class="log-meta"><strong>Wind &amp; East-wall corridor correlation (ZIP 43617 + NWS KTOL):</strong> All <strong>9 of 9 (100%)</strong> verified events occurred with wind from the <strong>SSW–W–NW (199°–306°)</strong> sector (vs. 58.3% of all Dec 10–24 hours and only 22.2% during the clean 72.8h Dec 21–23 run), including 42.5 mph gusts during the mild 50.2 F Dec 13 lockout and 34–41 mph KTOL gusts during the Dec 24 cold front. Because the 3" exhaust exits low on the <strong>East wall (~20 ft from the neighboring house)</strong> while combustion air draws indoors from the basement, westerly gusts can create turbulent leeward suction/pressure swings across the flue. Note that Dec 10 and Dec 17 (2:52 PM) also tripped in lighter 8–12 mph gusts and resets still require 3–7 attempts, pointing to a narrow underlying SCOT/combustion/gas margin compounded by unbalanced leeward wind exposure.</p>
+        <h3>7-month lockout summary (May 13 – Dec 24, 2026: 23 total, 100% EB)</h3>
+        <p>Continuous boiler status logging since May 13, 2026 recorded <strong>23 unique lockouts — every single one code EB (0 other fault codes)</strong>. Matching all 17 Jun 1 – Dec 24 lockouts against 4,968 hourly 43617 weather records shows <strong>no overall wind speed or direction bias</strong>: lockout average wind/gust was <strong>7.5 / 16.1 mph</strong> vs. <strong>6.9 / 15.2 mph</strong> overall; gusts &ge; 20 mph occurred in <strong>23.5% (4/17)</strong> vs. <strong>22.9%</strong> baseline; and West-sector winds (SSW–W–NW, 195°–315°) occurred in <strong>52.9% (9/17)</strong> vs. <strong>49.1%</strong> baseline. The December westerly cluster largely reflected normal Toledo winter wind direction; severe leeward gusts on the East-wall 20-ft corridor (Dec 13 42.5 mph, Dec 24 34–41 mph) or simultaneous furnace gas draw are at most secondary triggers on an already-weak internal SCOT margin.</p>
+
+        <div class="baseline-grid">
+          <div class="baseline-item">
+            <span class="baseline-label">May 2026</span>
+            <span class="baseline-val">6 (May 13–14)</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Jun 2026</span>
+            <span class="baseline-val">1 (74.6 F)</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Jul 2026</span>
+            <span class="baseline-val">1 (81.7 F)</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Aug 2026</span>
+            <span class="baseline-val">0</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Sep 2026</span>
+            <span class="baseline-val">3 (Sep 17, 3&times;/42m)</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Oct 2026</span>
+            <span class="baseline-val">2 (55–68 F)</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Nov 2026</span>
+            <span class="baseline-val">2 (35–46 F)</span>
+          </div>
+          <div class="baseline-item">
+            <span class="baseline-label">Dec 2026</span>
+            <span class="baseline-val">8 (+1 self-retry)</span>
+          </div>
+        </div>
+
+        <details class="ref-group" open style="margin-top: 16px;">
+          <summary>Earlier May–Nov 2026 EB lockouts (15 events — includes calm summer/fall DHW-only)</summary>
+          <div class="ref-body">
+            <table class="log-list" style="margin: 0;">
+              <thead>
+                <tr>
+                  <th>Date and time (ET)</th>
+                  <th>Event</th>
+                  <th>Outdoor</th>
+                  <th>Wind / Gust (43617)</th>
+                  <th>Context</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="log-when">May 13–14</td>
+                  <td><span class="status-lockout">6&times; EB cluster</span></td>
+                  <td>46.7–61.3 F</td>
+                  <td>WNW–NW–NNW–N 10–14 / 18–31 mph</td>
+                  <td>Earliest entries in boiler event log (May 13: 7:42 AM, 12:27 PM, 9:13 PM; May 14: 11:14 AM, 1:16 PM, 1:26 PM EDT)</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Jun 9, 12:32 AM</td>
+                  <td><span class="status-lockout">EB lockout (16.9h)</span></td>
+                  <td>74.6 F</td>
+                  <td>SSE 5.5 / 9.6 mph</td>
+                  <td>Warm summer overnight — DHW-only, calm south-southeast air, zero furnaces or radiant</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Jul 12, 4:20 PM</td>
+                  <td><span class="status-lockout">EB lockout (3.4h)</span></td>
+                  <td>81.7 F</td>
+                  <td>ENE 6.1 / 19.0 mph</td>
+                  <td>Peak summer afternoon (82 F) — DHW-only, light east-northeast breeze, zero heating load</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Sep 17, 8:14–8:56 PM</td>
+                  <td><span class="status-lockout">3&times; EB in 42 min (16.2h)</span></td>
+                  <td>71.6 F</td>
+                  <td>NNE 4.9 / 9.2 mph</td>
+                  <td>Three consecutive lockouts (8:14, 8:52, 8:56 PM EDT) in calm 72 F evening air — DHW-only, zero heating load</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Oct 14, 1:35 AM</td>
+                  <td><span class="status-lockout">EB lockout (6.3h)</span></td>
+                  <td>68.3 F</td>
+                  <td>N 4.6 / 10.5 mph</td>
+                  <td>Mild fall overnight — light north wind, no winter heating demand</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Oct 21, 11:39 AM</td>
+                  <td><span class="status-lockout">EB lockout (18.5h)</span></td>
+                  <td>54.7 F</td>
+                  <td>N 2.3 / 9.2 mph</td>
+                  <td>Nearly dead-calm midday air (2.3 mph north)</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Nov 17, 9:30 AM</td>
+                  <td><span class="status-lockout">EB lockout (20.9h)</span></td>
+                  <td>35.0 F</td>
+                  <td>SW 4.9 / 9.8 mph</td>
+                  <td>Light wind during early heating season</td>
+                </tr>
+                <tr>
+                  <td class="log-when">Nov 20, 1:04 AM</td>
+                  <td><span class="status-lockout">EB lockout (5.9h)</span></td>
+                  <td>46.0 F</td>
+                  <td>SW 8.8 / 15.4 mph</td>
+                  <td>Mild overnight transition</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
 
         <h3>10-day normal running baseline (burner on, space heating)</h3>
         <div class="baseline-grid">
@@ -1022,49 +1134,49 @@
 
       <section class="section" id="checklist">
         <h2>Requested on-site checks and measurements</h2>
-        <p>Per Viessmann B2HB service instructions (5680 495-21, p. 80) and installation instructions (p. 19) for EB / detail 194. Tap items to check them off while on site.</p>
+        <p>Per Viessmann B2HB service instructions (5680 495-21, p. 80) and installation instructions (p. 19) for EB / detail 194 — ordered with <strong>Priority #1 internal SCOT / combustion checks first</strong> (per 7-month summer/fall EB proof), followed by secondary gas-supply and East-wall venting checks. Tap items to check them off while on site.</p>
 
         <ul class="checklist" id="tech-checklist">
           <li>
             <label class="check-label">
-              <input type="checkbox" data-key="gas-pressure">
-              <span class="check-text"><strong>Two-point static and dynamic gas inlet pressure ("w.c.):</strong> measure both at the B2HB 199 gas-valve inlet <em>and</em> upstream near the 2" main / outdoor 1813B2 (7 "w.c.) meter outlet — at idle, B2HB 199 alone at 100% high fire, and simultaneously with all 3 house Trane furnaces firing (~450–500k Btu/h) to confirm 4 to 14 "w.c. with no droop at ignition or high fire (separates 1"→3/4" branch loss from outdoor utility 1813B2 regulator droop).</span>
-            </label>
-          </li>
-          <li>
-            <label class="check-label">
-              <input type="checkbox" data-key="gas-test-tee">
-              <span class="check-text"><strong>Permanent gas pressure test port (requested add-on):</strong> install a permanent 1/4" NPT test port with a rated brass isolation valve at the existing 3/4" drip-leg cap beside the B2HB 199 (no pipe cutting) for future gauge or continuous pressure logging.</span>
-            </label>
-          </li>
-          <li>
-            <label class="check-label">
               <input type="checkbox" data-key="ionization">
-              <span class="check-text"><strong>Ionization electrode and SCOT signal:</strong> inspect electrode condition, burner-gauze gap, lead and ground continuity, and record live ionization current during ignition and SCOT calibration.</span>
+              <span class="check-text"><strong>Priority #1 — Ionization electrode, burner gauze, and SCOT signal:</strong> inspect electrode condition, burner-gauze gap, lead and ground continuity, and record live ionization current during ignition and SCOT calibration.</span>
             </label>
           </li>
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="combustion">
-              <span class="check-text"><strong>Combustion analysis and gas valve check:</strong> record O2, CO2, CO, and flue temperature at minimum and maximum input; verify gas-type allocation and gas-valve modulation stability.</span>
-            </label>
-          </li>
-          <li>
-            <label class="check-label">
-              <input type="checkbox" data-key="vent-condensate">
-              <span class="check-text"><strong>East-wall 20-ft corridor wind exposure, unbalanced room-air intake, flue screen, and condensate drain:</strong> evaluate the straight horizontal 3" black PPs exhaust with radial screen on the East wall (~20 ft from the neighboring house — 9/9 events occurred during SSW–W–NW leeward wind/gusts) paired with open indoor room-air intake — assess piping balanced 2-pipe/concentric outdoor combustion air to the same East wall (or a Viessmann-approved wind-resistant termination), screen icing/moisture restriction, and condensate trap/drain flow.</span>
+              <span class="check-text"><strong>Priority #1 — Combustion analysis and modulating gas valve check:</strong> record O2, CO2, CO, and flue temperature at minimum and maximum input; verify gas-type allocation, SCOT calibration execution, and gas-valve modulation stability.</span>
             </label>
           </li>
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="fault-history">
-              <span class="check-text"><strong>Fault memory and 2024 HX verification:</strong> read internal Vitotronic fault log (accounting for display clock offset) and inspect the 2024 heat-exchanger and burner assembly condition.</span>
+              <span class="check-text"><strong>Priority #1 — Fault memory and 2024 HX / burner inspection:</strong> read internal Vitotronic fault log (accounting for display clock offset) and inspect the 2024 heat-exchanger and burner assembly condition, gaskets, and condensate trap/drain flow.</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="gas-pressure">
+              <span class="check-text"><strong>Secondary — Two-point static and dynamic gas inlet pressure ("w.c.):</strong> measure both at the B2HB 199 gas-valve inlet <em>and</em> upstream near the 2" main / outdoor 1813B2 (7 "w.c.) meter outlet — at idle, B2HB 199 alone at 100% high fire, and simultaneously with all 3 house Trane furnaces firing (~450–500k Btu/h) to confirm 4 to 14 "w.c. with no droop at ignition or high fire (separates 1"→3/4" branch loss from outdoor utility 1813B2 regulator droop).</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="gas-test-tee">
+              <span class="check-text"><strong>Requested add-on — Permanent gas pressure test port:</strong> install a permanent 1/4" NPT test port with a rated brass isolation valve at the existing 3/4" drip-leg cap beside the B2HB 199 (no pipe cutting) for future gauge or continuous pressure logging.</span>
+            </label>
+          </li>
+          <li>
+            <label class="check-label">
+              <input type="checkbox" data-key="vent-condensate">
+              <span class="check-text"><strong>Secondary — Flue recirculation, screen, and East-wall 20-ft corridor venting:</strong> inspect the straight horizontal 3" black PPs East-wall exhaust (~20 ft from neighboring house) and radial end screen for moisture/icing or flue-gas recirculation alongside the open indoor room-air intake; 7-month logs show no overall wind bias, though severe leeward gusts (Dec 13 42.5 mph, Dec 24 34–41 mph) may still compound a tight SCOT margin — assess whether piping balanced 2-pipe/concentric outdoor intake or a wind-resistant termination is worthwhile.</span>
             </label>
           </li>
           <li>
             <label class="check-label">
               <input type="checkbox" data-key="written-log">
-              <span class="check-text"><strong>Written handover record:</strong> document measured gas pressures, ionization and combustion numbers, any parts replaced, and post-repair calibration results.</span>
+              <span class="check-text"><strong>Written handover record:</strong> document measured ionization and combustion numbers, static/dynamic gas pressures, any parts replaced, and post-repair SCOT calibration results.</span>
             </label>
           </li>
         </ul>
